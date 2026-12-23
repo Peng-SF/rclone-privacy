@@ -1,1 +1,3 @@
 # rclone-privacy
+
+Personal rclone app for Google Drive access. No data is collected or shared.
